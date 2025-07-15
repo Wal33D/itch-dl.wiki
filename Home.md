@@ -21,6 +21,7 @@
 - 🔑 **[API Keys](API-Keys.md)** - Authentication setup
 - 📖 **[Usage Guide](Usage.md)** - Command-line examples
 - ⚙️ **[Configuration](Configuration.md)** - Config files and profiles
+- 🐛 **[Troubleshooting](Troubleshooting.md)** - Common issues and solutions
 
 </td>
 <td width="50%">
@@ -40,16 +41,18 @@
 ## ⚡ 30-Second Setup
 
 ```bash
-# 1. Install globally
+# 1. Install globally (requires v0.6.4+ for best compatibility)
 npm install -g itch-dl
 
 # 2. Get your API key from: https://itch.io/user/settings/api-keys
 
 # 3. Start downloading!
-itch-dl https://itch.io/jam/gmtk-2023 --api-key YOUR_API_KEY
+itch-dl https://baraklava.itch.io/manic-miners --api-key YOUR_API_KEY
 ```
 
 > 💡 **Pro tip**: Save your API key in a [config file](Configuration.md) to avoid typing it every time!
+> 
+> 🔧 **Latest update**: v0.6.4 fixed compatibility issues for users with no purchased games
 
 ---
 
@@ -98,12 +101,13 @@ itch-dl https://itch.io/jam/gmtk-2023 --api-key YOUR_API_KEY
 - **[API Keys](API-Keys.md)** - Getting, securing, and using your itch.io API key
 - **[Usage](Usage.md)** - Complete command reference with real examples
 - **[Configuration](Configuration.md)** - Config files, profiles, environment variables
+- **[Troubleshooting](Troubleshooting.md)** - Common issues and their solutions
 
 ### 🎯 Quick References
 - [Command examples](Usage.md#basic-examples)
 - [Filter options](Usage.md#file-filtering)
 - [Configuration examples](Configuration.md#example-configurations)
-- [Troubleshooting](Installation.md#troubleshooting)
+- [Tested games list](Tested-Games.md) - Verified working URLs
 
 ---
 
