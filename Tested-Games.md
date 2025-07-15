@@ -68,14 +68,47 @@ These browse pages work for bulk downloading:
 - **Private Collections** - Only work if you have access
 - **Access-restricted games** - Not supported
 
+## 🧪 Help Wanted: Advanced Testing
+
+### 💰 We Need Testers with Paid Games!
+
+**Current limitation**: We've only tested free games so far. We need community help to test:
+
+- **Individual paid games** you own
+- **My Purchases** functionality with real purchased games
+- **File filtering** with paid game downloads
+- **Different file types** from paid games
+
+**How to help**: If you have purchased games on itch.io, please test them with itch-dl and report your results!
+
+### 📦 Bundle Testing Needed
+
+**Current status**: Bundles are marked as "not supported" but we need real-world testing to confirm:
+
+- What errors occur with bundle URLs?
+- Do any workarounds exist?
+- Are there bundle types that might work?
+
+**How to help**: Try bundle URLs like `https://itch.io/b/1234/bundle-name` and report what happens.
+
+### 🔐 Access-Restricted Games
+
+If you have access to games with special download restrictions, we'd love to know how itch-dl behaves with them.
+
 ## 🤝 Contributing Test Results
 
 Found a game that works (or doesn't work) with itch-dl? Please:
 
 1. Test with the latest version
-2. Report your findings in the [GitHub Issues](https://github.com/Wal33D/itch-dl/issues)
+2. Report your findings in the [GitHub Issues](https://github.com/Wal33D/itch-dl/issues) or [Discussions](https://github.com/Wal33D/itch-dl/discussions)
 3. Include the exact URL and any error messages
+4. **For paid games**: Feel free to anonymize URLs if you're not comfortable sharing game names
+
+### 🛡️ Privacy Note
+- Your API key stays with you - never share it
+- Only share what you're comfortable with
+- Error messages and general results are most helpful
 
 ---
 
-**Last Updated**: 2025-07-15 (v0.6.4)
+**Last Updated**: 2025-07-15 (v0.6.5)
